@@ -1,4 +1,4 @@
-# Team Members
+
 | Role                        | Name                   |
 | ----------------------------| -----------------------|
 | Business Portfolio Manager  | [Matthew Hall](Matthew.Hall@gov.bc.ca>)           |
